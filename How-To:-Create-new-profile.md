@@ -10,6 +10,6 @@ There are three profile types distinguished within authselect: _default, vendor 
 2. **vendor** profile is a profile type for 3rd party vendors that needs to extend some default profile. This profile type overwrites default profile with the same name making the default profile hidden from the administrator.
 3. **custom** profile is a profile created by administrator. Custom profile are accessible through a special token as `custom/$profile_name`.
 
-More information on each profile type and profiles in general can be found at [Authselect profile types](../wiki/Profiles:-Types) and [Authselect profile definition](../wiki/Profiles:-Types).
+More information on each profile type and profiles in general can be found at [Authselect profile types](../wiki/Profiles:-Types) and [Authselect profile definition](../wiki/Profiles:-Definition).
 
 ## Creating new profile
