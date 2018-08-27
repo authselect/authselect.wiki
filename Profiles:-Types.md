@@ -1,9 +1,5 @@
 # Authselect profile types
 
-Authselect is a profile based configuration generator. An authselect profile can be seen as set of files describing the resulting configuration. We call these files "templates" as they can contain a simple templating language.
-
-## Profile types
-
 Authselect distinguishes between three profile types: _default, vendor and custom_. Type of the profile depends on the location on the disk where the profile is stored. By default, the locations are as follows:
 
 * **default** profiles are stored at `/usr/share/authselect/default`
