@@ -72,14 +72,7 @@ Files under `/etc/authselect` **(a)** will be backed up including `/etc/authsele
 
 ## Implementation Details
 
-Authselect will gain new command `authselect restore`. This command will have the ability to restore configuration from backup by providing name of the backup and also list available backups. For example:
-
-```
-$ authselect restore BACKUP
-  ... restore the configuration
-$ authselect restore --list
-  ... list of available backups
-```
+Authselect will gain new commands `backup-list`, `backup-remove`, `backup-restore` that will help managing available backups.
 
 Authselect commands `apply-changes`, `enable-feature`, `disable-feature` will gain option backup (which is already available for `select`) to tell authselect to save backup of current configuration before generating new one.
 
